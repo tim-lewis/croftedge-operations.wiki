@@ -8,7 +8,7 @@ Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor i
 
 <table>
 <tr><th>Issue</th><th>Description</th><th>Notes</th></tr>
-<tr><td><a href="#">operations#01</td><td>DescriptionName</td><td>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</td></td></tr>
+<tr><td><a href="https://github.com/tim-lewis/croftedge-operations/issues/1">operations#01</td><td>DescriptionName</td><td>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</td></td></tr>
 <tr><td>operations#02</td><td>DescriptionName</td><td>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</td></td></tr>
 </table>
 
